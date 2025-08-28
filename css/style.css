@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(to right , #4e54c8 , #8f94fb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-box{
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px 20px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.1);
+    width: 28%;
+    min-width: 350px;
+}
+
+.main-header{
+    text-align: center;
+    font-size: 34px;
+    /* text-decoration: underline; */
+}
+
+.input-btn-group{
+    /* background-color: blue; */
+    position: relative;
+    margin: 15px 0px;
+}
+
+.task-input{
+    outline: 0;
+    border: 1px solid gainsboro;
+    border-radius: 30px;
+    height: 50px;
+    width: 100%;
+    padding: 10px 15px;
+}
+
+.add-btn{
+    outline: 0;
+    border: 0;
+    background: linear-gradient(to right , #4e54c8 , #8f94fb);
+    font-size: 24px;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    color: white;
+    position: absolute;
+    cursor: pointer;
+    right: 4px;
+    top: 2.5px;
+}
+
+.add-btn:hover{
+    opacity: 0.8;
+}
+
+.task-list{
+    /* background-color: chocolate; */
+    text-align: center;
+    list-style: none;
+}
+
+.task-list li{
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    padding: 10px 20px;
+    margin-top: 5px;
+    /* background-color: aqua; */
+}
+
+.list-item-btn{
+    border: 0;
+    outline: 0;
+    font-size: 15px;
+    padding: 3px 5px;
+    border-radius: 3px;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(to right , #4e54c8 , #8f94fb);
+}
+
+.list-item-btn:hover{
+    opacity: 0.7;
+}
+
+.delete-btn{
+    background: red;
+}
